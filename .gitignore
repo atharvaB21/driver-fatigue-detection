@@ -1,3 +1,18 @@
+# ── Project-specific ──
+
+# MediaPipe model (large binary, auto-downloaded)
+models/face_landmarker.task
+models/shape_predictor_68_face_landmarks.dat
+
+# Generated sound files
+sounds/*.wav
+
+# SQLite database (session-specific)
+*.db
+
+# Screenshots
+screenshot_*.png
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
